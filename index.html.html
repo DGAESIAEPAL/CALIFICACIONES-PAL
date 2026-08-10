@@ -1,0 +1,422 @@
+```html
+<header class="main-header">
+    <div class="header-content">
+        <div>
+            <h1>Historial académico</h1>
+            <p>HISTORIAL ACADEMICO DE El PROGRAMA DE ASESORÍAS EN LÍNEA —</p>
+        </div>
+
+        <span class="status-badge"> DOCUMENTO OFICIAL</span>
+    </div>
+</header>
+
+<section class="student-card">
+
+    <div class="student-title">
+        <h2>Información del alumno</h2>
+    </div>
+
+    <div class="student-grid">
+
+        <div class="field">
+            <span class="label">Alumno</span>
+            <span class="value">Eliud Yahel Flores Arauz</span>
+        </div>
+
+        <div class="field">
+            <span class="label">Periodo</span>
+            <span class="value">2026</span>
+        </div>
+
+        <div class="field">
+            <span class="label">Plantel</span>
+            <span class="value">
+                Colegio de Ciencias y Humanidades
+                Plantel Naucalpan
+            </span>
+        </div>
+
+        <div class="field">
+            <span class="label">Área / Asignaturas</span>
+            <span class="value">
+                Física I, Matemáticas III
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TERCER SEMESTRE -->
+
+<section class="semester">
+
+    <div class="semester-header">
+        <div>
+            <h2>Tercer semestre</h2>
+            <span>Resultados académicos de El Programa de Asesorías en Línea</span>
+        </div>
+
+        <span class="semester-number">03</span>
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Asignatura</th>
+                    <th>Calificación</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="number">01</td>
+
+                    <td>
+                        <strong>
+                            MATEMÁTICAS III
+                        </strong>
+                        <small>
+                            ALGEBRA Y GEOMETRÍA
+                        </small>
+                    </td>
+
+                    <td class="grade">
+                        <span>9</span>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td class="number">02</td>
+
+                    <td>
+                        <strong>
+                            FÍSICA I
+                        </strong>
+                        <small>
+                            Asignaturas
+                        </small>
+                    </td>
+
+                    <td class="grade">
+                        <span>8</span>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<div class="academic-summary">
+
+    <div>
+        <span>Asignaturas mostradas</span>
+        <strong>2</strong>
+    </div>
+
+
+
+</div>
+
+
+<footer class="footer">
+
+    <strong> Documento Oficial 
+
+</footer>
+
+
+<style>
+
+.main-header {
+    background: #f5f5f5;
+    border-bottom: 1px solid #cfcfcf;
+    padding: 22px 28px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.main-header p {
+    margin: 6px 0 0;
+    color: #666;
+    font-size: 13px;
+}
+
+.status-badge {
+    padding: 6px 12px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #555;
+}
+
+
+.student-card {
+    max-width: 1100px;
+    margin: 22px auto;
+
+    background: #fff;
+    border: 1px solid #d0d0d0;
+}
+
+.student-title {
+    background: #eeeeee;
+    border-bottom: 1px solid #d0d0d0;
+    padding: 12px 18px;
+}
+
+.student-title h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.student-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.field {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.field:nth-child(odd) {
+    border-right: 1px solid #e2e2e2;
+}
+
+.label {
+    display: block;
+    color: #777;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.value {
+    display: block;
+    color: #222;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+.semester {
+    max-width: 1100px;
+    margin: 25px auto;
+
+    background: white;
+    border: 1px solid #cfcfcf;
+}
+
+
+.semester-header {
+    background: #ededed;
+    border-bottom: 1px solid #cfcfcf;
+
+    padding: 14px 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.semester-header h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.semester-header span {
+    display: block;
+    margin-top: 4px;
+    color: #777;
+    font-size: 12px;
+}
+
+.semester-number {
+    font-size: 20px !important;
+    font-weight: bold;
+    color: #777 !important;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f7f7f7;
+    color: #555;
+
+    text-align: left;
+
+    padding: 11px 14px;
+
+    border-bottom: 1px solid #ccc;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #e2e2e2;
+
+    font-size: 13px;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.number {
+    width: 55px;
+    color: #888;
+}
+
+td strong {
+    display: block;
+    font-size: 13px;
+}
+
+td small {
+    display: block;
+    margin-top: 4px;
+    color: #888;
+}
+
+
+.grade {
+    width: 130px;
+    text-align: center;
+}
+
+.grade span {
+    display: inline-flex;
+
+    width: 40px;
+    height: 32px;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #bbb;
+    border-radius: 2px;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+.academic-summary {
+    max-width: 1100px;
+    margin: 20px auto;
+
+    display: flex;
+    gap: 15px;
+}
+
+.academic-summary div {
+    flex: 1;
+
+    background: #fff;
+    border: 1px solid #d0d0d0;
+
+    padding: 14px 18px;
+}
+
+.academic-summary span {
+    display: block;
+    font-size: 11px;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.academic-summary strong {
+    display: block;
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+
+.footer {
+    max-width: 1100px;
+    margin: 30px auto;
+
+    padding: 18px;
+
+    border-top: 1px solid #ccc;
+
+    color: #666;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.footer strong {
+    color: #8a0000;
+}
+
+
+@media (max-width: 700px) {
+
+    .student-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field:nth-child(odd) {
+        border-right: none;
+    }
+
+    .academic-summary {
+        flex-direction: column;
+        margin: 20px 12px;
+    }
+
+    .student-card,
+    .semester {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+
+    .header-content {
+        padding: 0 12px;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+}
+
+</style>
+```
